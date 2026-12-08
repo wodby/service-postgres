@@ -4,13 +4,17 @@ type: db
 title: PostgreSQL
 guidance: GUIDANCE.md
 options:
+- version: '19'
+  tag: 19-r8
+  digest: sha256:dc35820aec67c869857127a9dd7ce0b8d3626ade8175cd6bfbd46a9eee843dfb
+  eol: '2031-11-19T00:00:00+00:00'
 - version: '18'
-  tag: 18-r7
-  digest: sha256:8f664f5e3e75cb1cbf96452b44796739892ad6b21945c05ef19404c8f0b470ed
+  tag: 18-r8
+  digest: sha256:f98ec5efa99c66f049a2f92b264bcb58f87268399478504ea41826e69b82e0eb
   eol: '2030-11-14T00:00:00+00:00'
 - version: '17'
-  tag: 17-r7
-  digest: sha256:b3e4e958a1d7171335989ae3d4f3377d4d5417a6b9656829453997c62a6e661a
+  tag: 17-r8
+  digest: sha256:7a3a5f7f64fdcf87b709c1dae809162053527eaf076d9e49566dd92805cbae26
   eol: '2029-11-08T00:00:00+00:00'
 endpoints:
 - name: postgres
@@ -162,6 +166,13 @@ helm:
 configs:
 - name: config
   title: PostgreSQL config
+  version: '19'
+  filepath: /etc/gotpl/postgresql.conf.tmpl
+  default:
+    source: image
+    filepath: /etc/gotpl/postgresql-19.conf.tmpl
+- name: config
+  title: PostgreSQL config
   version: '18'
   filepath: /etc/gotpl/postgresql.conf.tmpl
   default:
@@ -194,6 +205,7 @@ backups:
     - 'filepath=/var/lib/postgresql/backup.sql.gz'
   stream:
     optionVersions:
+    - '19'
     - '18'
     - '17'
     args:

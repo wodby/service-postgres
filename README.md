@@ -32,7 +32,7 @@ configuration for PostgreSQL.
 | --- | --- |
 | Service name | `postgres` |
 | Type | Database |
-| Versions | `18` by default; `17` supported |
+| Versions | `19` by default; `18` and `17` supported |
 | Workloads | `main` (StatefulSet), primary; fixed replica count |
 | Containers | `postgresql` using `wodby/postgres` |
 | Endpoints | `postgres`: TCP 5432 |
@@ -53,7 +53,7 @@ of the application.
 
 ## Optional pgvector capability
 
-The PostgreSQL 18 image includes pgvector, but the service does not enable any
+The PostgreSQL images include pgvector, but the service does not enable any
 database extension by default. Stacks that require pgvector can add `vector` to
 `POSTGRES_DB_EXTENSIONS`; the configured extensions are created in both the
 initial database and databases provisioned through Wodby.
