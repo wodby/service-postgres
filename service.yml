@@ -5,16 +5,16 @@ title: PostgreSQL
 guidance: GUIDANCE.md
 options:
 - version: '19'
-  tag: 19-r8
-  digest: sha256:dc35820aec67c869857127a9dd7ce0b8d3626ade8175cd6bfbd46a9eee843dfb
+  tag: 19-r9
+  digest: sha256:d1385df40e6a138dcee021631e867a851c107aa80735d8aef0b8326956c5bee0
   eol: '2031-11-19T00:00:00+00:00'
 - version: '18'
-  tag: 18-r8
-  digest: sha256:f98ec5efa99c66f049a2f92b264bcb58f87268399478504ea41826e69b82e0eb
+  tag: 18-r9
+  digest: sha256:4afbd1c2272fd1781728940a22cdcc84633ee6d50f319504c297784e4eff7230
   eol: '2030-11-14T00:00:00+00:00'
 - version: '17'
-  tag: 17-r8
-  digest: sha256:7a3a5f7f64fdcf87b709c1dae809162053527eaf076d9e49566dd92805cbae26
+  tag: 17-r9
+  digest: sha256:899d617f7db62e43f39c2cb5d2f59c00384e2d084bd2ace03fe300bd3723b3d3
   eol: '2029-11-08T00:00:00+00:00'
 endpoints:
 - name: postgres
